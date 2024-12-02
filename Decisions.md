@@ -23,3 +23,17 @@ TheGame
       The Panel
 ```
 
+#Combat System
+Interaction of stance, terrain and discoverability.
+Because of stance, it was decided that a nation can only have one army on each square. Moving another army in will merge them.
+
+
+# Battle initiation
+Interestingly hard. Battle is something that happens when _two _hostile armies come together. So you have to check:
+* What squares have armies on them
+* Are those armies hostile to one another (deferred)
+* 
+
+What happens if three hostile armies are on the same square?
+
+
